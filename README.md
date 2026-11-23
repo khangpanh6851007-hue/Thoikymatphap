@@ -1,49 +1,48 @@
-# 🌌 Thời Kỳ Mạt Pháp - Web Tĩnh Tỉnh Thức
+# Thời Kỳ Mạt Pháp 2026 – Hành Trình Tỉnh Thức
 
-> Trang web tương tác giới thiệu về triết lý **Thời Kỳ Mạt Pháp**, phân tích các điểm nhấn của thời đại số và cung cấp định hướng tâm thức để vượt qua nghịch cảnh.
+Website tĩnh tiếng Việt về học Phật, chánh niệm và thực hành thiện lành.
 
----
+## Tính năng
 
-## 📸 Tổng Quan Dự Án
+- Giao diện tối, hiệu ứng màu vàng kim và xanh ngọc, tương thích điện thoại.
+- Giới thiệu thời kỳ Mạt Pháp theo hướng chiêm nghiệm và giáo dục.
+- Nội dung tự quán chiếu về nghiệp qua thân, khẩu, ý (không chấm điểm nghiệp).
+- Chế độ thức tỉnh và bài thực tập chánh niệm một phút.
+- Gieo thông điệp tỉnh thức ngẫu nhiên.
+- Thư viện danh mục kinh Phật và chủ đề pháp thoại tham khảo.
+- Lịch tu tập 365 ngày năm 2026, đánh dấu tiến độ.
+- Đọc nội dung bằng Speech Synthesis của trình duyệt/thiết bị.
+- Nhật ký hồi hướng lưu cục bộ trên trình duyệt.
 
-Dự án này được thiết kế theo phong cách tối giản, hiện đại với tông màu tối (Dark Mode) chủ đạo, tạo cảm giác tĩnh lặng và huyền bí. Giao diện hoàn toàn tương thích và tối ưu hóa để chạy trực tiếp trên các trình soạn thảo mã nguồn di động như **Acode** hoặc **Trebedit**, cũng như các trình duyệt web thông thường.
-
----
-
-## ✨ Tính Năng Nổi Bật
-
-* **📖 Mô Tả Chi Tiết:** Giải mã khái niệm Mạt pháp, sự suy vi của Chánh pháp và cách quy luật vũ trụ vận hành trong giai đoạn biến động.
-* **⚡ Điểm Nhấn Thời Đại (Tính Năng Mới):**
-  * *Hệ Thống Nghiệp Lực Thời Thực (Real-time Karma):* Nhân quả trổ quả nhanh chóng trong đời sống tinh thần.
-  * *Giao Diện Tâm Thần Phân Mảnh (Fragmented Focus):* Sự quá tải thông tin và ảo ảnh từ thế giới kỹ thuật số.
-  * *Chế Độ Thức Tỉnh Cấp Tốc (Fast-track Awakening):* Nghịch cảnh là áp lực thúc đẩy giác ngộ nội tâm.
-* **🧭 Hướng Dẫn Vượt Qua:** Các bước thực hành cốt lõi (Chánh niệm, Thiểu dục, Chuyển hóa nghịch cảnh, Gieo phước đức).
-* **🔮 Gieo Quẻ Tỉnh Thức:** Tính năng tương tác JavaScript ngẫu nhiên giúp người dùng nhận thông điệp định hướng tâm thức mỗi ngày.
-
----
-
-## 🛠️ Công Nghệ Sử Dụng
-
-* **HTML5:** Cấu trúc ngữ nghĩa rõ ràng.
-* **CSS3:** Thiết kế tùy biến linh hoạt (Flexbox/Grid, CSS Variables, Hiệu ứng chuyển động mượt mà).
-* **JavaScript (Vanilla):** Xử lý logic tương tác gieo quẻ động.
-
----
-
-## 📱 Hướng Dẫn Chạy Trên Điện Thoại (Acode / Trebedit)
-
-Bạn có thể dễ dàng chạy dự án này trực tiếp trên thiết bị Android của mình:
-
-1. Tải và cài đặt ứng dụng **Acode** hoặc **Trebedit** từ kho ứng dụng.
-2. Tạo một file mới đặt tên là **`index.html`**.
-3. Sao chép toàn bộ mã nguồn từ file `index.html` của kho lưu trữ này và dán vào.
-4. Lưu file và chọn tính năng **Preview** (Xem trước) để trải nghiệm trang web.
-
----
-
-## 📂 Cấu Trúc Thư Mục
+## Cấu trúc triển khai
 
 ```text
 .
-├── index.html       # Tệp mã nguồn chính (HTML + CSS + JS gộp chung)
-└── README.md        # Tài liệu giới thiệu dự án
+├── index_nang_cap_2026.html
+├── README.md
+└── .github/
+    └── workflows/
+        └── deploy.yml
+```
+
+Workflow GitHub Pages sẽ đóng gói `index_nang_cap_2026.html` thành `index.html` khi triển khai.
+
+## Chạy thử trên máy
+
+Mở `index_nang_cap_2026.html` bằng trình duyệt hiện đại. Một số tính năng như đọc giọng nói phụ thuộc vào hỗ trợ của trình duyệt và giọng tiếng Việt được cài trên thiết bị.
+
+## Đưa lên GitHub Pages
+
+1. Tạo một repository GitHub mới.
+2. Tải `index_nang_cap_2026.html`, `README.md` và thư mục `.github/workflows/` lên repository.
+3. Mở **Settings → Pages**.
+4. Trong **Build and deployment**, chọn **GitHub Actions** làm nguồn triển khai.
+5. Vào tab **Actions**, chờ workflow **Deploy static website to GitHub Pages** chạy thành công.
+6. Mở địa chỉ Pages được GitHub hiển thị trong **Settings → Pages**.
+
+## Lưu ý kỹ thuật
+
+- Đây là website tĩnh, không cần máy chủ backend hoặc bước build.
+- Dữ liệu lịch tu tập và nhật ký được lưu trong `localStorage` của trình duyệt hiện tại; xóa dữ liệu trình duyệt có thể làm mất dữ liệu.
+- Tính năng đọc là giọng đọc hệ thống qua Web Speech API, không phải dịch vụ AI cloud và không cần API key.
+- Nội dung Phật học trên trang là nội dung giới thiệu/chiêm nghiệm; nên đối chiếu bản dịch và nguồn kinh điển khi dùng cho nghiên cứu hoặc trích dẫn.
